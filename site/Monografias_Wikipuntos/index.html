@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Monografias WikiPuntos - SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;"></title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Monografias WikiPuntos";
+        var mkdocs_page_input_path = "Monografias_Wikipuntos.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;">
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Markdown/">Markdown</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Server_Apache_Http/">Server Apache HTTP (XAMPP)</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Base_de_Datos/">Base de Datos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../instalacion_geoserver/">Instalación Geoserver</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../github/">Github</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../instalacion_linux_ubuntu/">Instalacion de Linux Ubuntu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Guia%20QGIS/">Guia de QGIS</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="./">Monografias WikiPuntos</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#introduccion">Introducción</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#lista-de-software">Lista de software</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#requisitos-necesarios">Requisitos necesarios</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#procedimiento">Procedimiento</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#github-desktop">GitHub Desktop</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#keepass">KeePass</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#login-pgagmin">Login PgAgmin</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#login-keepass">Login KeePass</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#ruta-a-las-contrasenas">Ruta a las Contraseñas</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#perform-auto-type">Perform Auto-Type</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#filezilla">FileZilla</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#conexion-al-servidor">Conexión al servidor</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#credenciales-del-servidor">Credenciales del servidor</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#interfaz-filezilla">Interfaz FileZilla</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#pgadmin-gestor-de-base-de-datos">PgAdmin (Gestor de Base de Datos)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#conexion-al-servidor_1">Conexión al servidor</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#buscar-tabla">Buscar tabla</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#abrir-tabla">Abrir tabla</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#distribucion-de-pgadmin">Distribución de PgAdmin</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#abrir-herramienta-de-consulta">Abrir herramienta de consulta</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#interfaz-herramienta-de-consulta">Interfaz herramienta de consulta</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#comando-sql">Comando SQL</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#explicacion-del-comando-sql">Explicación del comando SQL</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#actualizar-los-datos">Actualizar los datos</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#extras">Extras</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#como-borrar-elementos-de-la-tabla">Cómo BORRAR elementos de la tabla</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#como-editar-un-campo-de-la-tabla">Cómo EDITAR un campo de la tabla</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Preguntas_frecuentes/">Preguntas frecuentes</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;"></a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Monografias WikiPuntos</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="monografias-de-wiki-puntos">Monografías de Wiki Puntos</h1>
+<h2 id="introduccion">Introducción</h2>
+<p>Preparar una base de datos con los metadatos necesarios de la monografias, para q desde la app web puedan ser descargados x los usuarios. Y wikipuntos es un sistema.</p>
+<h2 id="lista-de-software">Lista de software</h2>
+<ol>
+<li>GitHub Desktop</li>
+<li>KeePass</li>
+<li>FileZilla</li>
+<li>PgAdmin (La versión de navegador tiene login propio)</li>
+</ol>
+<h2 id="requisitos-necesarios">Requisitos necesarios</h2>
+<ol>
+<li>Cuenta en GitHub para acceder al repositorio MasterKey.</li>
+<li>Contraseña para acceder a las contraseñas de KeePass.</li>
+<li>Ip y credenciales necesarias para ingresar a la base de datos con FileZilla en el servidor Linux.</li>
+</ol>
+<h2 id="procedimiento">Procedimiento</h2>
+<h3 id="github-desktop">GitHub Desktop</h3>
+<p>Ingresar al repositorio <a href="https://github.com/SIG-IGM/MasterKey" title="MasterKey">MasterKey</a>, para ellos se necesita autorización del IGM. Una vez obtenido el acceso se debe abrir GitHub Desktop y clonarlo en tu Pc.</p>
+<p>Durante el proceso de clonar los archivos se solicitará una ruta deseada, en esa ruta aparecerá una carpeta con el software KeePass (también se requiere permiso de escritura en la dirección donde se clone el repositorio).</p>
+<h3 id="keepass">KeePass</h3>
+<p>KeePass Password Safe es un gestor de contraseñas que permite proteger las distintas contraseñas de forma segura. Ocupamos este software para gestionar el acceso al PostgreSQL entre otros servicios que requieran credenciales.</p>
+<h4 id="login-pgagmin">Login PgAgmin</h4>
+<p>Ingresar desde el navegador a la IP <a href="http://10.1.1.52/pgadmin4/login">http://10.1.1.52/pgadmin4/login</a>, aparecerá la página de gestión de base de datos, solicitará el usuario y contraseña que se encuentran en KeePass.</p>
+<p><img alt="pgAdmin_Login" src="../img/Apache/pgadminLogin.png" /></p>
+<h4 id="login-keepass">Login KeePass</h4>
+<p>Abrir KeePass y entramos ingresando la contraseña maestra.</p>
+<p><img alt="KeePass_Login" src="../img/Apache/KeePass%20Login.jpg" /></p>
+<h3 id="ruta-a-las-contrasenas">Ruta a las Contraseñas</h3>
+<p>Buscar en el fichero a la izquierda “Archivos.igm.gub.uy”. (IGM/Reportes de Incidentes Ejército/Visualizadores)</p>
+<p><img alt="KeePass_Ficheros" src="../img/Apache/KeePass%20Ficheros.png" /></p>
+<h3 id="perform-auto-type">Perform Auto-Type</h3>
+<p>Buscar la contraseña PgAdmin – 10.1.1.52 (archivos.igm.gub.uy)</p>
+<p>Click derecho y Perform Auto-Type, esta opción autocompletará el usuario y contraseña en cualquier software en cuestión cuando éste seleccionado el primero campo de datos (ej. El campo usuario) del formulario.</p>
+<p><img alt="Perform_AutoType" src="../img/Apache/Auto-Type.png" /></p>
+<h2 id="filezilla">FileZilla</h2>
+<p>FileZilla es un software de transferencia de archivos (FTP) que es un protocolo de red estandarizado que se utiliza para transferir archivos entre un cliente y un servidor a través de Internet o cualquier otra red TCP/IP.</p>
+<h3 id="conexion-al-servidor">Conexión al servidor</h3>
+<p>Ingresar credenciales de la base de datos del servidor yendo a la opción “Abrir Gestor de Sitios”.</p>
+<p><img alt="Abrir_Gestor_de_Sitios" src="../img/Apache/Abrir%20Gestor%20de%20Sitios.png" /></p>
+<h3 id="credenciales-del-servidor">Credenciales del servidor</h3>
+<ol>
+<li>Protocolo: SFTP – SSH File Transfer Protocol.</li>
+<li>Servidor: 10.1.1.52</li>
+<li>Usuario y contraseña se carga desde el KeePass siendo la key “Linux Root - 10.1.1.52 (Archivos.igm.gub.uy)”</li>
+</ol>
+<p><img alt="Gestor_de_sitios" src="../img/Apache/Gestor%20de%20Sitios.png" /></p>
+<h3 id="interfaz-filezilla">Interfaz FileZilla</h3>
+<p>Una vez dentro se ven dos módulos que están partidos a la mitad, la parte superior es el navegador de directorios y el inferior muestra los ficheros dentro del mismo. El módulo izquierdo muestra la computadora del usuario y la derecha el servidor.</p>
+<p><img alt="Modulos_Directorios_Ficheros" src="../img/Apache/modulos%20directorios%20ficheros.png" /></p>
+<p>Buscar las monografías en el servidor (Ruta: /home/administrador/github/descargas-controladas/DownloadableFiles)</p>
+<p>Una vez se está a la vista los archivos de “DowloadbleFiles”, estos servirán de referencia para completar en el base de datos los campos correspondientes con el nombre o la información que se requiera.</p>
+<h2 id="pgadmin-gestor-de-base-de-datos">PgAdmin (Gestor de Base de Datos)</h2>
+<p>PgAdmin se utilizará para manejar la base de datos, agregar los campos necesarios a cada Monografía y actualizarlos, para que puedan ser utilizados por el GeoServicio. Lo que se necesita hacer es insertar campos utilizando código SQL, cada campo mantendrá los tipos de datos ya establecidos en la tabla pero falta agregar las monografías del servidor.</p>
+<ol>
+<li>Ingresar con las coordenadas del KeePass.</li>
+<li>
+<h3 id="conexion-al-servidor_1">Conexión al servidor</h3>
+Conectarse al servidor haciendo doble click en “Servers  (1)”. Se abrirá una ventana la cual ingresaras la contraseña de KeePass “postgres - PostgresSQL - 10.1.1.52 (Archivos.igm.gub.uy)”
+<img alt="PgAdmin_Server" src="../img/Apache/PgAdmin%20Server.jpg" /></li>
+<li>
+<h3 id="buscar-tabla">Buscar tabla</h3>
+Ahora buscar la base de datos correspondientes a las Monografías de WikiPuntos, en este caso la ruta es “Servers(1)/descargas/Bases de Datos(2)/Downloads/Esquemas/public/Tablas (2)/file_data” 
+<img alt="RutaFileData" src="../img/Apache/RutaFileData.jpg" /></li>
+<li>
+<h3 id="abrir-tabla">Abrir tabla</h3>
+Para eso dar click derecho en (file_data/Ver Editar Datos/Todas las Filas)
+<img alt="PgAdminTodasLasFilas" src="../img/Apache/pgadminTodasLasFilas.png" /></li>
+<li>
+<h3 id="distribucion-de-pgadmin">Distribución de PgAdmin</h3>
+La distribución del PgAdmin tiene un explorador para llegar a las bases de datos, las tablas con los datos crudos y una consola que opera con código SQL con la cual se podrá hacer una gran variedad de ediciones a la tabla de forma automática.
+<img alt="PgAdmin_Explicacion" src="../img/Apache/pgadmin_Explicacion.png" /></li>
+<li>
+<h3 id="abrir-herramienta-de-consulta">Abrir herramienta de consulta</h3>
+Ahora abriremos la opción de Herramienta de consultas, la utilizaremos para crear los nuevos campos en la tabla de la base de datos con código SQL.
+<img alt="PgAdmin_Herramientas_de_consulta" src="../img/Apache/pgadmin_Herramienta%20de%20consulta.png" /></li>
+<li>
+<h3 id="interfaz-herramienta-de-consulta">Interfaz herramienta de consulta</h3>
+Se abrirá una nueva pestaña con una interfaz parecida a la anterior, pero aquí es donde se van a crear los nuevos datos. Lo que se hará es escribir la consulta SQL en el Panel de comandos para que escriba nuevos datos en la base “file_data” anterior.
+<img alt="PgAdmin_Explicacion" src="../img/Apache/PgAdmin_Herramientas%20de%20Consulta%202.png" /></li>
+<li>
+<h3 id="comando-sql">Comando SQL</h3>
+Primero se escribe el comando SQL, segundo se da al botón Play para que ejecute el código y tercero la consola confirmará la buena ejecución del código o el error del mismo.
+<img alt="SQL_Expliación" src="../img/Apache/SQL%20Expliaci%C3%B3n.png" /></li>
+</ol>
+<h3 id="explicacion-del-comando-sql">Explicación del comando SQL</h3>
+<ul>
+<li>INSERT: se utiliza para insertar nuevos registros en una tabla.</li>
+<li>INTO: se utiliza para especificar la tabla en la que se van a insertar los datos.</li>
+<li>public.file_data(): esta es la cita a la tabla a trabajar, y dentro de los paréntesis se especifican las columnas que definen la información a ingresar, siendo estas separadas por comas. Ej. INSERT INTO tabla (columna1, columna2, ..., columnaN)</li>
+<li>Values(): es el comando utilizado para definir los valores de las tablas. Se ingresan dentro de los paréntesis manteniendo el mismo orden utilizado en public.file_data(). Los valores deben coincidir con el tipo de variable ingresándole los textos dentro de comillas simples (ej. ‘texto’).</li>
+<li>
+<h3 id="actualizar-los-datos">Actualizar los datos</h3>
+Para finalizar el proceso de agregar un elemento. Volvemos a la pestaña de la tabla, se oprime el botón PLAY (Execute/Reresh) y debería aparecer en la tabla el elemento creado.
+<img alt="SQL_Final" src="../img/Apache/SQL%20Final.png" /></li>
+</ul>
+<hr />
+<h2 id="extras">Extras</h2>
+<h3 id="como-borrar-elementos-de-la-tabla">Cómo BORRAR elementos de la tabla</h3>
+<p>En el Panel de Comando SQL se debe poner el código:</p>
+<pre><code>DELETE FROM tabla WHERE (condición) 
+</code></pre>
+<p>Ejemplo:</p>
+<pre><code>DELETE FROM public.file_data WHERE id=110
+</code></pre>
+<h3 id="como-editar-un-campo-de-la-tabla">Cómo EDITAR un campo de la tabla</h3>
+<p>Para la edición de campos que por alguna razón tengan errores, dar doble click al campo que se desee editar, se desplegará un cuadro con el puntero listo para escribir.
+<img alt="Editar_Campo" src="../img/Apache/Editar_campo.jpg" /></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Guia%20QGIS/" class="btn btn-neutral float-left" title="Guia de QGIS"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Preguntas_frecuentes/" class="btn btn-neutral float-right" title="Preguntas frecuentes">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Guia%20QGIS/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Preguntas_frecuentes/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

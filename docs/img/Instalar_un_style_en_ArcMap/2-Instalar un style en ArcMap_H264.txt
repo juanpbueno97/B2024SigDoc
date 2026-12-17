@@ -1,0 +1,4 @@
+<video width="100%" controls preload="metadata">
+  <source src="../img/Instalar_un_style_en_ArcMap/2-Instalar un style en ArcMap_H264.mp4" type="video/mp4">
+  Tu navegador no soporta la reproducción de video.
+</video>

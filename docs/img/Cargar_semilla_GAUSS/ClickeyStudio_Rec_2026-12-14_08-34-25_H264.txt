@@ -1,0 +1,4 @@
+<video width="100%" controls preload="metadata">
+  <source src="../img/Cargar_semilla_GAUSS/ClickeyStudio_Rec_2026-12-14_08-34-25_H264.mp4" type="video/mp4">
+  Tu navegador no soporta la reproducción de video.
+</video>

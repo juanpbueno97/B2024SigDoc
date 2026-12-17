@@ -1,0 +1,23 @@
+site_name: SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;">
+site_url: ""
+theme: readthedocs
+
+nav:
+  #-Inicio:
+    - Home: index.md
+  #-Guias:
+    - Markdown: Markdown.md
+    - Server Apache HTTP (XAMPP): Server_Apache_Http.md 
+    - Base de Datos: Base_de_Datos.md
+    - Instalación Geoserver: instalacion_geoserver.md
+    - Github: github.md
+    - Instalacion de Linux Ubuntu: instalacion_linux_ubuntu.md
+    - Guia de QGIS: Guia QGIS.md
+    - Instalar una fuente: Instalar_una_fuente.md
+    - Instalar un style en ArcMap: Instalar_un_style_en_ArcMap.md
+    - Como cambiar una simbología en ArcMap: Como_cambiar_una_simbología_en_ArcMap.md
+    - Cargar semilla GAUSS: Cargar_semilla_GAUSS.md
+  #-Proyectos SIG:
+    - Monografias WikiPuntos: Monografias_Wikipuntos.md
+  #-Preguntas frecuentes:
+    - Preguntas frecuentes: Preguntas_frecuentes.md

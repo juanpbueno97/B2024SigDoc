@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Markdown - SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;"></title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Markdown";
+        var mkdocs_page_input_path = "Markdown.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;">
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="./">Markdown</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#que-es-markdown">Que es Markdown</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#negrita-y-cursiva">Negrita y cursiva</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#titulo">Título</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#parrafos">Párrafos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#listas">Listas</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#codigo">Código</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#imagenes-e-hipervinculos">Imágenes e hipervínculos</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#hypervinculo-o-link">Hypervinculo o Link</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#imagenes">Imagenes</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tablas">Tablas</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#enmascaramiento-con-barra-invertida">Enmascaramiento con barra invertida</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Server_Apache_Http/">Server Apache HTTP (XAMPP)</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Base_de_Datos/">Base de Datos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../instalacion_geoserver/">Instalación Geoserver</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../github/">Github</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../instalacion_linux_ubuntu/">Instalacion de Linux Ubuntu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Guia%20QGIS/">Guia de QGIS</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Monografias_Wikipuntos/">Monografias WikiPuntos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Preguntas_frecuentes/">Preguntas frecuentes</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;"></a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Markdown</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="markdown">Markdown</h1>
+<hr />
+<h2 id="que-es-markdown">Que es Markdown</h2>
+<p>Markdown es un lenguaje de marcado ligero.  Es un lenguaje de marcado sin formato que se utiliza para crear documentos legibles tanto en su forma original como en su forma convertida. Markdown es fácil de aprender y utilizar, y es compatible con una amplia gama de aplicaciones.</p>
+<p>Markdown se utiliza para una variedad de propósitos, incluyendo:</p>
+<ul>
+<li>Creación de documentos, como blogs, sitios web, artículos, presentaciones, etc.</li>
+<li>Toma de notas</li>
+<li>Creación de documentación técnica</li>
+<li>Creación de código</li>
+</ul>
+<hr />
+<h2 id="negrita-y-cursiva">Negrita y cursiva</h2>
+<p>Crear negritas y cursivas con Markdown es particularmente fácil, ya que solo son necesarios los asteriscos. Para poner una palabra o grupo de palabras en cursiva, inserta un asterisco antes y después de ellas. Para la negrita, utiliza dos. Si deseas remarcar un área de texto en negrita y cursiva, pon tres asteriscos. Como alternativa, también puedes utilizar guiones bajos.</p>
+<p><em>Texto en cursiva</em><br />
+<em>Texto en cursiva</em><br />
+<strong>Texto en negrita</strong><br />
+<strong>Texto en negrita</strong><br />
+<strong><em>Texto en cursiva y negrita</em></strong><br />
+<strong><em>Texto en cursiva y negrita</em></strong></p>
+<pre><code>*Texto en cursiva*
+_Texto en cursiva_
+**Texto en negrita**
+__Texto en negrita__
+***Texto en cursiva y negrita***
+___Texto en cursiva y negrita___
+</code></pre>
+<hr />
+<h2 id="titulo">Título</h2>
+<pre><code># Título 1
+## Título 2
+### Título 3
+#### Título 4
+##### Título 5
+###### Título 6
+</code></pre>
+<hr />
+<h2 id="parrafos">Párrafos</h2>
+<p>En el lenguaje Markdown, utilizamos líneas vacías para separar los párrafos. Para crear un bloque de texto completamente nuevo (etiqueta), simplemente se introduce una línea en blanco. Es importante tener en cuenta que para Markdown es suficiente si la línea está visualmente vacía. Por lo tanto, si contiene caracteres en blanco, como tabulaciones o espacios, el analizador los ignorará e interpretará que la línea está vacía. Si deseas insertar un salto de línea como el de la etiqueta
+, introduce <strong>dos espacios</strong> al final de la línea.</p>
+<hr />
+<h2 id="listas">Listas</h2>
+<p>Para crear una lista no ordenada en Markdown, puedes utilizar el signo de más, un guion o un asterisco. Con las tres opciones obtendrás el mismo resultado.</p>
+<ul>
+<li>Elemento de la lista 1</li>
+<li>Elemento de la lista 2</li>
+<li>Elemento de la lista 3</li>
+</ul>
+<pre><code> + Elemento de la lista 1
+ + Elemento de la lista 2
+ + Elemento de la lista 3
+</code></pre>
+<p>Si lo que quieres es crear una lista ordenada, deberás introducir un número con un punto directamente después.</p>
+<ol>
+<li>Elemento de la lista 1</li>
+<li>Elemento de la lista 2</li>
+<li>Elemento de la lista 3</li>
+</ol>
+<pre><code> 1. Elemento de la lista 1
+ 2. Elemento de la lista 2
+ 3. Elemento de la lista 3
+</code></pre>
+<hr />
+<h2 id="codigo">Código</h2>
+<p>Para marcar un área de texto como código, Markdown utiliza el llamado acento grave, que no debe confundirse con la comilla simple. Se pone un acento al principio y otro al final del área de texto correspondiente para delimitarla. De esta manera, el código fuente o los comandos de software se pueden insertar directamente en el texto.</p>
+<pre><code>Así se escribe `código`.
+</code></pre>
+<p><code>código</code></p>
+<p>Para marcar un bloque completo como código fuente, inserta una tabulación o cuatro espacios en blanco en cada línea. Si deseas sangrar más algunas líneas, solo tienes que añadir más tabulaciones o espacios.</p>
+<p><code>Aquí todavía continúa el texto.
+  Esta es la primera línea del bloque de código.
+     La segunda línea tiene aún más sangría.
+  Esta es otra línea del bloque de código.
+Aquí vuelve a empezar el texto.</code></p>
+<pre><code>`Aquí todavía continúa el texto.
+  Esta es la primera línea del bloque de código.
+     La segunda línea tiene aún más sangría.
+  Esta es otra línea del bloque de código.
+Aquí vuelve a empezar el texto.`
+</code></pre>
+<p>Si eres de los que prefieren utilizar caracteres para iniciar y finalizar los bloques de código, también puedes marcar el área correspondiente insertando tres acentos graves al principio y al final. Asimismo, muchos editores de Markdown ofrecen la opción de resaltar el texto automáticamente con colores. Para hacerlo, justo después de los tres acentos graves, especifica el lenguaje del código fuente en que está escrito el texto.</p>
+<pre><code class="language-html">&lt;html&gt;
+  &lt;head&gt;
+  &lt;/head&gt;
+&lt;/html&gt;
+</code></pre>
+<pre><code>```&lt;html&gt;
+    &lt;head&gt;
+    &lt;/head&gt;
+&lt;/html&gt;```
+</code></pre>
+<h2 id="imagenes-e-hipervinculos">Imágenes e hipervínculos</h2>
+<h3 id="hypervinculo-o-link">Hypervinculo o Link</h3>
+<p>Con Markdown también puedes insertar imágenes e hipervínculos en tu texto. Ambos se introducen mediante una combinación de corchetes y paréntesis. Para crear un enlace, debes escribir el texto de anclaje –es decir, las palabras o frases que se verán en el texto– entre corchetes y añadir el URL directamente después entre paréntesis. Además, si deseas añadir al hipervínculo un título opcional que el usuario verá cuando desplace el ratón sobre él, solo tienes que escribir el texto entre paréntesis y entre comillas dobles, separado del URL por un espacio.</p>
+<pre><code>A continuación se muestra un [Link](https://ejemplo.com/ &quot;Título opcional del enlace&quot;).
+</code></pre>
+<p>Si insertas un URL o una dirección de correo electrónico en el texto principal, la mayoría de los editores de Markdown crearán automáticamente un hipervínculo seleccionable. Para implementarlo, utiliza los caracteres de menor que y mayor que. Marcando el URL como código con los acentos graves, como es habitual, evitarás que el editor lo implemente automáticamente.</p>
+<p><a href="https://ejemplo.com">https://ejemplo.com</a><br />
+<code>https://ejemplo.com</code></p>
+<pre><code>&lt;https://ejemplo.com&gt;
+`https://ejemplo.com`
+</code></pre>
+<h3 id="imagenes">Imagenes</h3>
+<p>Al igual que los hipervínculos, en los documentos Markdown también se pueden insertar imágenes. En este caso, primero tendrás que poner un signo de exclamación. Después, deberás escribir el texto alternativo de la imagen entre corchetes y el URL que dirige a la imagen entre paréntesis. Esta se mostrará directamente en el texto.</p>
+<pre><code>![Esta es una imagen de ejemplo](https://ejemplo.com/imagen.jpg)
+</code></pre>
+<p><img alt="Esta es una imagen de ejemplo" src="https://ejemplo.com/imagen.jpg" /></p>
+<p><strong>Imagen con hypervinculo</strong></p>
+<p>También es posible combinar imágenes e hipervínculos. Si deseas insertar un enlace en el que se pueda hacer clic detrás de la imagen, puedes anidar una función dentro de la otra. En este caso, la imagen se convertirá en un texto de anclaje y, por lo tanto, deberá figurar entre corchetes.</p>
+<pre><code>[![Esta es una imagen de ejemplo](https://ejemplo.com/imagen.jpg)](https://ejemplo.com)
+</code></pre>
+<hr />
+<h2 id="tablas">Tablas</h2>
+<p>Markdown permite dibujar tablas mediante plecas (|). Cada celda está separada por uno de estos caracteres. Para crear encabezados que se distingan visualmente del resto del contenido, se subrayan las celdas correspondientes con guiones.</p>
+<table>
+<thead>
+<tr>
+<th>Columna 1</th>
+<th>Columna 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>B</td>
+</tr>
+<tr>
+<td>C</td>
+<td>D</td>
+</tr>
+</tbody>
+</table>
+<pre><code>|Columna 1|Columna 2|
+|---------|---------|
+|    A    |    B    |
+|    C    |    D    |
+</code></pre>
+<p>Lo cierto es que no importa si las plecas están una debajo de la otra: esto solo facilita la legibilidad cuando se ve el documento Markdown en su versión sin formato. Lo mismo se aplica a las plecas que aparecen a los lados, que también son irrelevantes en términos de compilación.</p>
+<hr />
+<h2 id="enmascaramiento-con-barra-invertida">Enmascaramiento con barra invertida</h2>
+<p>Además de los caracteres específicos correspondientes a HTML, Markdown utiliza ciertos símbolos para el marcado. Si se utilizan, el analizador reaccionará cuando realice la conversión. Son los siguientes:</p>
+<pre><code>Asterisco: *
+Guion: -
+Guion bajo: _
+Paréntesis: ()
+Corchetes: []
+Llaves: {}
+Punto: .
+Signo de exclamación: !
+Almohadilla: #
+Acento grave: `
+Barra invertida: \
+</code></pre>
+<p>Para utilizar estos caracteres en sentido literal, solo debes insertar una barra invertida delante de cada uno de ellos. Es importante escribir la barra invertida antes de cada carácter, por ejemplo, tanto delante del paréntesis de apertura como del de cierre.</p>
+<p>Esto es un *ejemplo con asteriscos*</p>
+<pre><code>Esto es un \*ejemplo con asteriscos\*.
+</code></pre>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href=".." class="btn btn-neutral float-left" title="Home"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Server_Apache_Http/" class="btn btn-neutral float-right" title="Server Apache HTTP (XAMPP)">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href=".." style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Server_Apache_Http/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

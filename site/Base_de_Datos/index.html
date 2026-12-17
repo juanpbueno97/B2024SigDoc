@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Base de Datos - SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;"></title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Base de Datos";
+        var mkdocs_page_input_path = "Base_de_Datos.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;">
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Markdown/">Markdown</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Server_Apache_Http/">Server Apache HTTP (XAMPP)</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="./">Base de Datos</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#como-funcionan-las-bases-de-datos">¿Cómo funcionan las bases de datos?</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#que-es-una-base-de-datos-geografica-gdb">¿Qué es una base de datos geográfica (GDB)?</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#porque-es-bueno-tratar-los-datos-en-una-geo-databen-lugar-de-los-tipicos-archivos">¿Porque es bueno tratar los datos en una Geo Databen lugar de los típicos archivos?</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#existen-2-tipos-de-geo-database-bases-de-datos-basadas-en-archivos-en-el-entorno-de-arcgis">Existen 2 tipos de Geo Database: Bases de datos basadas en Archivos (en el entorno de ArcGIS)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#bases-de-datos-multi-usuario">Bases de datos Multi-usuario</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#spatial-database-engine-enterprise-geo-database">Spatial Database Engine / Enterprise Geo DataBase</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#estructura-de-una-geo-database">Estructura de una Geo DataBase</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#partes-de-una-geo-database">Partes de una Geo Database</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#dominios">Dominios</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#dataset">Dataset</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#datos-o-features">Datos o Features</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#creacion-de-una-file-geo-data-bases">Creación de una File Geo Data Bases:</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../instalacion_geoserver/">Instalación Geoserver</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../github/">Github</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../instalacion_linux_ubuntu/">Instalacion de Linux Ubuntu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Guia%20QGIS/">Guia de QGIS</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Monografias_Wikipuntos/">Monografias WikiPuntos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Preguntas_frecuentes/">Preguntas frecuentes</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">SIG Doc <img src="../img/logo.png" style="width:100px; height:100px;"></a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Base de Datos</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="base-de-datos">Base de Datos</h1>
+<p>La Base de Datos o DB (Data Base en inglés) es un conjunto de información perteneciente a un mismo contexto, ordenada de modo sistemático para su posterior recuperación, análisis y/o transmisión.<br />
+Existen actualmente muchas formas de base de datos, va desde una biblioteca virtual hasta los bastos conjuntos de datos de información geográfica.</p>
+<p><img alt="Formas de bases de datos" src="../img/Base_de_datos/Formas%20de%20base%20de%20datos.png" /></p>
+<h2 id="como-funcionan-las-bases-de-datos">¿Cómo funcionan las bases de datos?</h2>
+<p>La contraparte de los datos y lo que hace funcionar estas Bases de Datos es el software, y no cualquier software, sino lo que es conocido como “Sistemas de Gestión de Bases de Datos” o DBMS por sus siglas en inglés (DataBase Management Systems), siendo estos diseñados teniendo en cuenta la forma sistemática en la que la información es guardada, pudiendo así hacer uso de la misma de forma rápida y eficaz.
+Los Gestores de Base de datos más conocidos son MySQL, PostgreSQL, MSSQL (Microsoft SQL), SQLite, y la que utilizamos para implementar las que utilizamos en ArcGIS el IGM es MSSQL</p>
+<p><img alt="Gestores de bases de datos" src="../img/Base_de_datos/Gestores%20de%20Base%20de%20Datos.png" /></p>
+<h2 id="que-es-una-base-de-datos-geografica-gdb">¿Qué es una base de datos geográfica (GDB)?</h2>
+<p>Es una forma de guardar los datos en una base de datos para tener alojada, tanto la información en si como su ubicación espacial, lo que dota a esta información de una gran flexibilidad y potencial para generar información derivada de la misma, a diferencia de como se trataba antiguamente la información geográfica (con los mapas impresos por ejemplo que eran para un cierto producto los datos y era difícil derivar nuevos productos)</p>
+<h2 id="porque-es-bueno-tratar-los-datos-en-una-geo-databen-lugar-de-los-tipicos-archivos">¿Porque es bueno tratar los datos en una Geo Databen lugar de los típicos archivos?</h2>
+<p>Todo radica en 2 factores claves que son el manejo y reutilización más fácil de la información y el motor de base de datos con capacidades SQL que nos permitirán consultar y tratar los datos según esos mismos datos con filtros (haciendo uso de las consultas o Query).</p>
+<p><img alt="Base de datos geográfico" src="../img/Base_de_datos/Base%20de%20datos%20geogr%C3%A1fico.png" /></p>
+<h2 id="existen-2-tipos-de-geo-database-bases-de-datos-basadas-en-archivos-en-el-entorno-de-arcgis">Existen 2 tipos de Geo Database: Bases de datos basadas en Archivos (en el entorno de ArcGIS)</h2>
+<p>Geo Data Bases basadas en archivos (hay 2 tipos en ArcGIS)</p>
+<ul>
+<li>GDB - File Geo Database (basada en archivos Binarios, propietaria de ESRI) </li>
+<li>MDB – Personal Geo Database (Basada en Microsoft Access)  </li>
+</ul>
+<p><strong>Beneficios de las MDB</strong>  </p>
+<ul>
+<li>Fáciles de transportar (sobre todo la .mdb al ser un solo archivo)  </li>
+<li>Transportan mas datos que solo los datos en si.</li>
+</ul>
+<p>File Geo Database (.GDB) / Personal Geo Database (.MDB)</p>
+<ul>
+<li>Las Geo Data Bases de archivo, son una buena forma de mover grandes cantidades de información de forma organizada.</li>
+<li>Permiten trabajar de forma mucho mas optimizada sobre los datos ya que poseen mejor rendimiento y mas organización en los datos que los Archivos sueltos como Shape (“.Shp”).</li>
+<li>Son ideales para respaldar información</li>
+</ul>
+<p><img alt="Tipos de Bases de datos" src="../img/Base_de_datos/Tipos%20de%20bases%20de%20datos.png" />
+<img alt="Diferencias entre GDB, MDB" src="../img/Base_de_datos/Diferencias%20entre%20GSDB%2C%20MDB.png" /></p>
+<h2 id="bases-de-datos-multi-usuario">Bases de datos Multi-usuario</h2>
+<p><strong>Existen 2 tipos de Geo Databas: Bases de datos Multi-usuario (en el entorno de ArcGIS)</strong></p>
+<ul>
+<li>Geo Data Base basadas en Servidores (hay 1 tipo en ArcGIS)</li>
+<li>SDE - Spatial Database Engine – también Conocida como Base de datos Empresarial, esta requiere Infraestructura Dedicada (Servidores, y licencia de ArcGIS Server, además de Infraestructura de red para su aprovechamiento) 
+<strong>Bentajas</strong></li>
+<li>Pensadas para la edición Multi-Usuario </li>
+<li>Tienen muchas mas función es que las de archivo (.GDB / .MDB) </li>
+<li>Pensadas para estar disponibles a través de red.</li>
+</ul>
+<p><img alt="Tipos Geo Database" src="../img/Base_de_datos/Tipos%20Geo%20Database.png" /></p>
+<h2 id="spatial-database-engine-enterprise-geo-database">Spatial Database Engine / Enterprise Geo DataBase</h2>
+<ul>
+<li>ArcGIS las identifica con la extensión “. SDE”.</li>
+<li>tienen un rendimiento de edición y visualizado un poco más variable que las basadas en archivo, porque depende de una infraestructura de datos (servidores y conexiones de interoperabilidad, pero pueden superar las basadas en Archivos).</li>
+<li>Tiene capacidades que no tienen las de archivo como es la disponibilidad y la edición multiusuario, ya que están en un servidor, todos los operadores pueden ver y editar datos sobre el mismo servidor, reduciendo así (en un entorno de trabajo correcto claro) las posibles inconsistencias de datos, y permitiendo la reutilización de la información que al mismo tiempo se está actualizando, y todo controlado por un motor de base de datos.</li>
+<li>En el IGM trabajamos con ArcGIS 10.3.1 y se utilizan bases de datos Empresariales gestionados por MSSQL en un servidor con Windows Server 2008 R2</li>
+</ul>
+<h2 id="estructura-de-una-geo-database">Estructura de una Geo DataBase</h2>
+<p>En el esquema de trabajo de ESRI (ArcGIS) las Geo DataBases se estructuran con 3 elementos fundamentales:</p>
+<p><img alt="Estructura de una Geo DataBase" src="../img/Base_de_datos/Estructura%20de%20una%20Geo%20DataBase.png" /></p>
+<h2 id="partes-de-una-geo-database">Partes de una Geo Database</h2>
+<h3 id="dominios">Dominios</h3>
+<ul>
+<li>Los Dominios son unas tablas con Datos y Claves que actúan como un filtro de información que nos permitirá guardar datos a través de su clave en lugar de su dato.  </li>
+<li>Se puede guardar esos datos guardando por ejemplo el 1, en lugar de “Transitable todo el Año” si tuviéramos definido el Dominio que se ve más abajo, logrando entre otras cosas ahorrar espacio en disco, Mejorar el rendimiento de la Base de datos, Unificar los datos generando, más consistencia en los mismos, y por ende mejorando la capacidad de búsqueda de información.</li>
+</ul>
+<p><img alt="Dominios" src="../img/Base_de_datos/Dominios.png" /></p>
+<h3 id="dataset">Dataset</h3>
+<ul>
+<li>Los Datasets son como si fuesen “Carpetas” o “agrupaciones de datos”</li>
+<li>Se usan para agrupar datos con condiciones similares y aplicarlas en él, como por ejemplo el Sistema de Referencia, Sistema de Proyección, la precisión de los datos, entre otras propiedades.</li>
+<li>Sirven además como carpetas que tienen los datos dentro de la base de datos y en el IGM lo utilizamos para agrupar datos por Rubro o Tipo, por ejemplo, Cultura tiene todos los Datos de elementos creados por el hombre e Demarcación los datos de la los Limites.</li>
+</ul>
+<h3 id="datos-o-features">Datos o Features</h3>
+<ul>
+<li>“Los Datos o Features” son las capas de datos en sí.</li>
+<li>Puede tener por ejemplo objetos geográficos, como el objeto de Calles, el de los Ríos, etc.,</li>
+<li>Pero también pueden tener datos derivados o relacionados, como una tabla de datos relacionada, una conexión con otra base, las anotaciones de un objeto geográfico, etc.</li>
+</ul>
+<h2 id="creacion-de-una-file-geo-data-bases">Creación de una File Geo Data Bases:</h2>
+<ol>
+<li>
+<p>Para crear una File Geo Data Base lo primero que hacemos es utilizar el Catálogo de Objetos desde ArcGIS, el mismo se puede abrir desde el botón en caso de que no esté abierto por defecto.<br />
+<img alt="File Geo Data" src="../img/Base_de_datos/File%20geo%20Data.png" /> </p>
+</li>
+<li>
+<p>Se hace clic derecho en la carpeta en la que se quiere crear la GDB, y se elige la opción “New o Nuevo” y el Botón del sub menú [   File Geodatabase] y ya tendremos una base de datos vacía.
+<img alt="File Geo Data 2" src="../img/Base_de_datos/File%20geo%20Data%202.png" /> </p>
+</li>
+<li>
+<p>Para crear los Datasets se hace clic derecho, pero seleccionando la BaseDeDatos.GDB, en el sub menú al hacer clic derecho, y se elige la opción “New o Nuevo” y el Botón del sub menú [ Facture Dataset… ] , y posteriormente la configuramos siguiendo los pasos del programa
+Imagen (File geo Data 3)<br />
+<img alt="File Geo Data 3" src="../img/Base_de_datos/File%20geo%20Data%203.png" /></p>
+</li>
+<li>
+<p>Para crear las Features se hace clic derecho, pero seleccionando en la BaseDeDatos.GDB el Dataset en donde vamos a crear la Feature, en el sub menú al hacer clic derecho, y se elige la opción “New o Nuevo” y el Botón del sub menú [ Facture Class… ] , y posteriormente la configuramos siguiendo los pasos del programa<br />
+<img alt="File Geo Data 4" src="../img/Base_de_datos/File%20geo%20Data%204.png" /></p>
+</li>
+</ol>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Server_Apache_Http/" class="btn btn-neutral float-left" title="Server Apache HTTP (XAMPP)"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../instalacion_geoserver/" class="btn btn-neutral float-right" title="Instalación Geoserver">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Server_Apache_Http/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../instalacion_geoserver/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

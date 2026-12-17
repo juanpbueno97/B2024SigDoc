@@ -1,0 +1,5 @@
+1-Instalar fuente tipográfica: Video en el cual se enseña a instalar una fuente tipográfica en el Sistema Operativo de Windows.
+
+2- Instalar un Style en ArcMap: Video en el cual se enseña a cargar un archivo Style en ArcMap para luego poder modificar la simbología y anotaciones.
+
+3- Como cambiar una simbología en ArcMap: Video en el cual se enseña a cambiar la simbología de Línea, Punto y Área dentro del programa «ArcMap» utilizando el archivo «Style» previamente instalado.
